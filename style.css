@@ -1,0 +1,46 @@
+body{
+font-family: Arial, sans-serif;
+margin:0;
+background:#f4f4f4;
+text-align:center;
+}
+
+header{
+background:#111;
+color:white;
+padding:40px;
+}
+
+section{
+background:white;
+margin:30px auto;
+padding:25px;
+max-width:700px;
+border-radius:10px;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+h2{
+margin-bottom:15px;
+}
+
+ul{
+list-style:none;
+padding:0;
+}
+
+li{
+padding:5px;
+}
+
+footer{
+margin-top:30px;
+padding:15px;
+background:#111;
+color:white;
+}
+header img{
+width:150px;
+border-radius:50%;
+margin-bottom:15px;
+}
